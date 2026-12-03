@@ -2,6 +2,11 @@
 - 👀 I’m interested in Computer Science and Cybersecuirty 
 - 🌱 I’m currently learning cyber defense and scripting
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tarmacjupiter/tarmacjupiter/output/pea-fork-dark.svg">
+  <img alt="My contributions, eaten like peas" src="https://raw.githubusercontent.com/tarmacjupiter/tarmacjupiter/output/pea-fork.svg">
+</picture>
+
 <!---
 tarmacjupiter/tarmacjupiter is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
