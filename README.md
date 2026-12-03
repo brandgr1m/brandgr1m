@@ -1,6 +1,10 @@
-- 👋 Hi, I’m @tarmacjupiter
-- 👀 I’m interested in Computer Science and Cybersecuirty 
-- 🌱 I’m currently learning cyber defense and scripting
+Hi, I'm Anthony, an engineer in Chicago. Outside of work I like building games that piss people off, building tools that I also use, and making AI Agents that do actual work
+
+I studied Computer Science at Northwestern, and I really miss the lake
+
+I really like computers, they're really cool
+
+You can find me on X at [@brandgr1m](https://x.com/brandgr1m)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tarmacjupiter/tarmacjupiter/output/pea-fork-dark.svg">
