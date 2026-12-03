@@ -7,8 +7,8 @@ I really like computers, they're really cool
 You can find me on X at [@brandgr1m](https://x.com/brandgr1m)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tarmacjupiter/tarmacjupiter/output/pea-fork-dark.svg">
-  <img alt="My contributions, eaten like peas" src="https://raw.githubusercontent.com/tarmacjupiter/tarmacjupiter/output/pea-fork.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brandgr1m/brandgr1m/output/pea-fork-dark.svg">
+  <img alt="My contributions, eaten like peas" src="https://raw.githubusercontent.com/brandgr1m/brandgr1m/output/pea-fork.svg">
 </picture>
 
 <!---
